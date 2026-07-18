@@ -1,106 +1,112 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=AI+%26+Data+Engineering+Student;Machine+Learning+Learner;Aspiring+AI+Engineer;DSA+in+C%2B%2B&center=true&width=550&height=50">
+  <img src="https://readme-typing-svg.demolab.com/?lines=AI+%26+Data+Engineering+Student;Machine+Learning;Data+Science;Building+End-to-End+ML+Projects&center=true&width=650&height=50">
 </p>
 
-# 👋 Hi, I'm Apoorva Shree
+<h1 align="center">Hi 👋, I'm Apoorva Shree</h1>
 
-## 🎓 AI and Data Engineering Student | 📊 Aspiring AI Engineer | 🤖 Machine Learning Enthusiast | DSA in C++ 
-
-I'm a AI and Data engineering student exploring Data Science and Machine Learning while strengthening my problem-solving skills through Data Structures & Algorithms.
+<h3 align="center">AI & Data Engineering Student | Machine Learning | Data Science</h3>
 
 ---
 
-## 🚀 Current Projects
+## 🚀 About Me
 
-### 📦 Customer Churn Prediction
-
-Machine Learning project for predicting customer churn using Python and Scikit-Learn, with a focus on business insights and model evaluation.
-
-**Highlights**
-
-* End-to-end machine learning pipeline for customer churn prediction.
-* Data cleaning, feature engineering, and exploratory data analysis (EDA).
-* Comparative modeling using Logistic Regression and Random Forest.
-* Model evaluation with ROC-AUC, Precision, Recall, and Confusion Matrix.
-* Feature importance analysis to identify key churn drivers.
-* Business recommendations for improving customer retention strategies.
-* Deployment of an interactive prediction application for real-world use.
-
-
-### 🎬 Netflix Data Analysis
-
-An Exploratory Data Analysis project built using Python and data visualization libraries.
-
-**Highlights**
-
-* Data cleaning and preprocessing
-* Genre-based analysis
-* Popularity and rating insights
-* Data visualizations and trend discovery
+- 🎓 B.Tech in Artificial Intelligence & Data Engineering
+- 🤖 Building end-to-end Machine Learning projects
+- 📊 Interested in Machine Learning, Data Analytics and Computer Vision
+- 🌱 Currently learning Machine Learning, Computer Vision, SQL and Model Deployment
 
 ---
 
-## 🌱 Currently Learning
+## 🛠️ Tech Stack
 
-* Data Structures & Algorithms (C++)
-* Machine Learning Fundamentals
-* Scikit-Learn
-* Data Analysis with Python
-
----
-
-## 💻 Languages
-
-* Python
-* C++
-
----
-
-## Techstacks:
+### Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
+
+### Machine Learning & Data Analysis
+
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?logo=python&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?logo=python&logoColor=white)
+
+### Deployment & Tools
+
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-
-## 🛠️ Tools
-
-* Git
-* GitHub
-* Jupyter Notebook
-* VS Code
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white)
 
 ---
 
-## 🎯 Current Goals
+# 📂 Projects
 
-* Build strong Machine Learning fundamentals
-* Build a portfolio of end-to-end Data Science and Machine Learning projects
-* Improve problem-solving through LeetCode
-* Secure a Data Science / Machine Learning Internship
+## 📈 Marketing Campaign Conversion Prediction
 
----
+**Tech Stack:** Python • Scikit-Learn • XGBoost • Streamlit
 
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=apoorva-shree\&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=apoorva-shree\&layout=compact)
-
----
-
-## 📫 Connect With Me
-
-* LinkedIn: www.linkedin.com/in/apoorva-shree-00ab25383
-* GitHub: https://github.com/apoorva-shree
+- End-to-end machine learning pipeline
+- Data preprocessing & feature engineering
+- Exploratory Data Analysis (EDA)
+- Model comparison & hyperparameter tuning
+- SHAP explainability
+- Feature importance analysis
+- Interactive Streamlit web application
+- Business recommendations based on model insights
 
 ---
 
-### ⚡ Fun Fact
+## 📉 Customer Churn Prediction
 
-I enjoy analyzing datasets, building projects from scratch, and solving algorithmic problems.
+**Tech Stack:** Python • Scikit-Learn • Streamlit
+
+- Customer churn prediction pipeline
+- Data preprocessing & EDA
+- Logistic Regression & Random Forest
+- Model evaluation using classification metrics
+- Feature importance analysis
+- Interactive Streamlit web application
+- Business recommendations for customer retention
+
+---
+
+## 🎬 Netflix Movies Data Analysis
+
+**Tech Stack:** Python • Pandas • NumPy • Matplotlib
+
+- Data cleaning & preprocessing
+- Exploratory Data Analysis (EDA)
+- Genre analysis
+- Rating & popularity analysis
+- Data visualization
+- Trend discovery
+
+---
+
+## 📚 Currently Learning
+
+- Machine Learning
+- Computer Vision
+- Data Analytics
+- SQL
+- Model Deployment
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=apoorva-shree&show_icons=true&theme=tokyonight" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=apoorva-shree&layout=compact&theme=tokyonight" height="170"/>
+</p>
+
+---
+
+## 📫 Connect with Me
+
+- 💼 LinkedIn: https://www.linkedin.com/in/apoorva-shree-00ab25383
+- 💻 GitHub: https://github.com/apoorva-shree
