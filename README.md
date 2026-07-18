@@ -12,8 +12,8 @@
 
 - 🎓 B.Tech in Artificial Intelligence & Data Engineering
 - 🤖 Building end-to-end Machine Learning projects
-- 📊 Interested in Machine Learning, Data Analytics and LLP
-- 🌱 Currently learning Machine Learning,LLP, SQL and Model Deployment
+- 📊 Interested in Machine Learning, Data Analytics and LLMs
+- 🌱 Currently learning Machine Learning, LLMs, SQL and Model Deployment
 
 ---
 
@@ -91,6 +91,7 @@
 
 - Machine Learning
 - Data Analytics
+- Large Language Models
 - SQL
 - Model Deployment
 
