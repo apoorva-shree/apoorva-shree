@@ -90,8 +90,8 @@
 ## 📚 Currently Learning
 
 - Machine Learning
-- Data Analytics
 - Large Language Models
+- Data Analytics
 - SQL
 - Model Deployment
 
