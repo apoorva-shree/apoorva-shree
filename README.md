@@ -4,7 +4,7 @@
 
 ### About me
 
-Hey! I'm an undergraduate student exploring the world of AI and data. I like understanding how things work, experimenting with different approaches, and building projects that solve meaningful problems. Currently focused on strengthening my skills in machine learning, programming, and problem-solving.
+Hey! I'm an undergraduate student at IIIT Kota, pursuing Artificial Intelligence & Data Engineering. I'm curious about how technology works and enjoy exploring ideas beyond what I learn in the classroom. I believe in learning by building, experimenting with different approaches, and solving problems hands-on. Currently, I'm strengthening my skills in Machine Learning, programming, and problem-solving while exploring new technologies and turning what I learn into practical projects. Always eager to learn something new, challenge myself, and keep growing.
 
 ### Languages & Technologies
 
